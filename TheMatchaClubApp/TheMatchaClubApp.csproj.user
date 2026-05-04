@@ -1,0 +1,89 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Forms\CustomersDesign.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\CustomersView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\CustomOrderTable.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\CustomOrderTableDesign.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\DashboardDesign.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\DashboardView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\InventoryCard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\InventoryCardDesign.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\ItemsDesign.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\ItemsView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\LoginDesign.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\MainShell.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\MainShellDesign.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\NavItem.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\NavItemDesign.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\OrdersDesign.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\OrdersView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\ProductCard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\ProductCardDesign.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\QuickSaleDesign.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\QuickSaleView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\ReportsDesign.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\ReportsView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\SettingsDesign.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\SettingsView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Forms\SetupWizardDesign.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\SetupWizardForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,48 @@
+C:\Desktop\TheMatchaClubApp\TheMatchaClubApp\obj\Debug\net10.0-windows\TheMatchaClubApp.csproj.GenerateResource.cache
+C:\Desktop\TheMatchaClubApp\TheMatchaClubApp\obj\Debug\net10.0-windows\TheMatchaClubApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Desktop\TheMatchaClubApp\TheMatchaClubApp\obj\Debug\net10.0-windows\TheMatchaClubApp.AssemblyInfoInputs.cache
+C:\Desktop\TheMatchaClubApp\TheMatchaClubApp\obj\Debug\net10.0-windows\TheMatchaClubApp.AssemblyInfo.cs
+C:\Desktop\TheMatchaClubApp\TheMatchaClubApp\obj\Debug\net10.0-windows\TheMatchaClubApp.csproj.CoreCompileInputs.cache
+C:\Desktop\TheMatchaClubApp\TheMatchaClubApp\bin\Debug\net10.0-windows\TheMatchaClubApp.exe
+C:\Desktop\TheMatchaClubApp\TheMatchaClubApp\bin\Debug\net10.0-windows\TheMatchaClubApp.deps.json
+C:\Desktop\TheMatchaClubApp\TheMatchaClubApp\bin\Debug\net10.0-windows\TheMatchaClubApp.runtimeconfig.json
+C:\Desktop\TheMatchaClubApp\TheMatchaClubApp\bin\Debug\net10.0-windows\TheMatchaClubApp.dll
+C:\Desktop\TheMatchaClubApp\TheMatchaClubApp\bin\Debug\net10.0-windows\TheMatchaClubApp.pdb
+C:\Desktop\TheMatchaClubApp\TheMatchaClubApp\obj\Debug\net10.0-windows\TheMatchaClubApp.dll
+C:\Desktop\TheMatchaClubApp\TheMatchaClubApp\obj\Debug\net10.0-windows\refint\TheMatchaClubApp.dll
+C:\Desktop\TheMatchaClubApp\TheMatchaClubApp\obj\Debug\net10.0-windows\TheMatchaClubApp.pdb
+C:\Desktop\TheMatchaClubApp\TheMatchaClubApp\obj\Debug\net10.0-windows\TheMatchaClubApp.genruntimeconfig.cache
+C:\Desktop\TheMatchaClubApp\TheMatchaClubApp\obj\Debug\net10.0-windows\ref\TheMatchaClubApp.dll
+C:\Desktop\TheMatchaClubApp\TheMatchaClubApp\bin\Debug\net10.0-windows\Guna.UI2.dll
+C:\Desktop\TheMatchaClubApp\TheMatchaClubApp\bin\Debug\net10.0-windows\ReaLTaiizor.dll
+C:\Desktop\TheMatchaClubApp\TheMatchaClubApp\bin\Debug\net10.0-windows\System.Management.dll
+C:\Desktop\TheMatchaClubApp\TheMatchaClubApp\bin\Debug\net10.0-windows\runtimes\win\lib\net7.0\System.Management.dll
+C:\Desktop\TheMatchaClubApp\TheMatchaClubApp\obj\Debug\net10.0-windows\TheMatchaClubApp.csproj.AssemblyReference.cache
+C:\Desktop\TheMatchaClubApp\TheMatchaClubApp\obj\Debug\net10.0-windows\TheMatch.6B098C47.Up2Date
+C:\Desktop\TheMatchaClubApp\TheMatchaClubApp\obj\Debug\net10.0-windows\TheMatchaClubApp.Properties.Resources.resources
+C:\Desktop\TheMatchaClubApp\TheMatchaClubApp\obj\Debug\net10.0-windows\TheMatchaClubApp.Forms.LoginForm.resources
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubApp\bin\Debug\net10.0-windows\TheMatchaClubApp.exe
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubApp\bin\Debug\net10.0-windows\TheMatchaClubApp.deps.json
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubApp\bin\Debug\net10.0-windows\TheMatchaClubApp.runtimeconfig.json
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubApp\bin\Debug\net10.0-windows\TheMatchaClubApp.dll
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubApp\bin\Debug\net10.0-windows\TheMatchaClubApp.pdb
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubApp\bin\Debug\net10.0-windows\Guna.UI2.dll
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubApp\bin\Debug\net10.0-windows\ReaLTaiizor.dll
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubApp\bin\Debug\net10.0-windows\System.Management.dll
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubApp\bin\Debug\net10.0-windows\runtimes\win\lib\net7.0\System.Management.dll
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubApp\obj\Debug\net10.0-windows\TheMatchaClubApp.csproj.AssemblyReference.cache
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubApp\obj\Debug\net10.0-windows\TheMatchaClubApp.Forms.DashboardView.resources
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubApp\obj\Debug\net10.0-windows\TheMatchaClubApp.Forms.LoginForm.resources
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubApp\obj\Debug\net10.0-windows\TheMatchaClubApp.Forms.MainShell.resources
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubApp\obj\Debug\net10.0-windows\TheMatchaClubApp.Properties.Resources.resources
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubApp\obj\Debug\net10.0-windows\TheMatchaClubApp.csproj.GenerateResource.cache
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubApp\obj\Debug\net10.0-windows\TheMatchaClubApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubApp\obj\Debug\net10.0-windows\TheMatchaClubApp.AssemblyInfoInputs.cache
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubApp\obj\Debug\net10.0-windows\TheMatchaClubApp.AssemblyInfo.cs
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubApp\obj\Debug\net10.0-windows\TheMatchaClubApp.csproj.CoreCompileInputs.cache
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubApp\obj\Debug\net10.0-windows\TheMatch.6B098C47.Up2Date
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubApp\obj\Debug\net10.0-windows\TheMatchaClubApp.dll
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubApp\obj\Debug\net10.0-windows\refint\TheMatchaClubApp.dll
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubApp\obj\Debug\net10.0-windows\TheMatchaClubApp.pdb
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubApp\obj\Debug\net10.0-windows\TheMatchaClubApp.genruntimeconfig.cache
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubApp\obj\Debug\net10.0-windows\ref\TheMatchaClubApp.dll

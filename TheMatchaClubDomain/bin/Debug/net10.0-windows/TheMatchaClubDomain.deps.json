@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "TheMatchaClubDomain/1.0.0": {
+        "runtime": {
+          "TheMatchaClubDomain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "TheMatchaClubDomain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

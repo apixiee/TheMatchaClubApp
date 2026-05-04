@@ -1,0 +1,14 @@
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubDomain\bin\Debug\net10.0-windows\TheMatchaClubDomain.exe
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubDomain\bin\Debug\net10.0-windows\TheMatchaClubDomain.deps.json
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubDomain\bin\Debug\net10.0-windows\TheMatchaClubDomain.runtimeconfig.json
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubDomain\bin\Debug\net10.0-windows\TheMatchaClubDomain.dll
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubDomain\bin\Debug\net10.0-windows\TheMatchaClubDomain.pdb
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubDomain\obj\Debug\net10.0-windows\TheMatchaClubDomain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubDomain\obj\Debug\net10.0-windows\TheMatchaClubDomain.AssemblyInfoInputs.cache
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubDomain\obj\Debug\net10.0-windows\TheMatchaClubDomain.AssemblyInfo.cs
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubDomain\obj\Debug\net10.0-windows\TheMatchaClubDomain.csproj.CoreCompileInputs.cache
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubDomain\obj\Debug\net10.0-windows\TheMatchaClubDomain.dll
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubDomain\obj\Debug\net10.0-windows\refint\TheMatchaClubDomain.dll
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubDomain\obj\Debug\net10.0-windows\TheMatchaClubDomain.pdb
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubDomain\obj\Debug\net10.0-windows\TheMatchaClubDomain.genruntimeconfig.cache
+C:\Users\APRIL JEAN DERECHO\Downloads\TheMatchaClubApp\TheMatchaClubApp\TheMatchaClubDomain\obj\Debug\net10.0-windows\ref\TheMatchaClubDomain.dll

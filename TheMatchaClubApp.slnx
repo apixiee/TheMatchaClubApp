@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TheMatchaClubApp/TheMatchaClubApp.csproj" />
+  <Project Path="TheMatchaClubDomain/TheMatchaClubDomain.csproj" />
+</Solution>
